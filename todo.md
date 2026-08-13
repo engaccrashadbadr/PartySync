@@ -15,4 +15,4 @@
 - [x] حفظ checkpoint أولي وتسليم رابط المشروع
 - [x] رفع المشروع إلى مستودع GitHub خاص وإرسال الرابط
 - [x] دفع النسخة الحالية إلى engaccrashadbadr/PartySync والتحقق من الملفات
-- [ ] إضافة GitHub Action وWorkflow لبناء APK وحفظه كـ Artifact
+- [x] إضافة GitHub Action وWorkflow لبناء APK وحفظه كـ Artifact
