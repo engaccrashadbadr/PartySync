@@ -5,7 +5,7 @@ import { SymbolWeight, SymbolViewProps } from "expo-symbols";
 import { ComponentProps } from "react";
 import { OpaqueColorValue, type StyleProp, type TextStyle } from "react-native";
 
-type IconMapping = Record<SymbolViewProps["name"], ComponentProps<typeof MaterialIcons>["name"]>;
+type IconMapping = Record<string, ComponentProps<typeof MaterialIcons>["name"]>;
 type IconSymbolName = keyof typeof MAPPING;
 
 /**
@@ -18,6 +18,17 @@ const MAPPING = {
   "paperplane.fill": "send",
   "chevron.left.forwardslash.chevron.right": "code",
   "chevron.right": "chevron-right",
+  "wifi": "wifi",
+  "fullscreen": "fullscreen",
+  "add-to-queue": "playlist-add",
+  "login": "login",
+  "play-arrow": "play-arrow",
+  "pause": "pause",
+  "replay-10": "replay-10",
+  "speed": "speed",
+  "people": "people",
+  "smartphone": "smartphone",
+  "shield": "shield",
 } as IconMapping;
 
 /**
